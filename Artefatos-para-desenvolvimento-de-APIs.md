@@ -30,4 +30,58 @@ Modelo de Arquitetura da APIopcional | Modelo que especifica e detalha a arquite
 <!--EndFragment-->
 </body>
 </html>
+<BR>
+<BR>
+<B>Artefatos de Saída</B><BR>
+<html><body>
+<!--StartFragment--><p data-pm-slice="1 4 []"><strong>Saída</strong></p>
 
+Item | Descrição | Responsável
+-- | -- | --
+Código Fonte (programas codificados)obrigatório | Código Fonte (programa codificado) desenvolvidos para implementar as funcionalidades (requisitos funcionais). O código ainda abrange bibliotecas, componentes, interfaces, scripts, serviços e builds. | Desenvolvedores
+Script de Configuraçãoobrigatório | Script que demonstra como fazer a configuração para uso da API, incluído a definição de endpoints, chaves e tudo que é necessário para configurar clientes e servidor da API. | Desenvolvedores
+Documentação obrigatório | Descreve a API e de forma sucinta as classes, objetos, objetos, métodos, funções, bibliotecas, serviços componentes, APIs definidas e/ou utilizadas no código fonte.Exemplo de Documentação da API ISNBhttps://brasilapi.com.br/docs#tag/IBGE/paths/~1ibge~1uf~1v1~1{code}/get | Desenvolvedores
+Teste Unitárioobrigatório | Teste que evidencia e demonstra que as unidades de API funcionam isoladamente | Desenvolvedores
+Teste de Integraçãoobrigatório | Teste que evidencia e demonstra que as unidades de software quando integradas funcionam. | Desenvolvedores
+
+<!--EndFragment-->
+</body>
+</html>
+
+Saída
+
+Item
+
+Descrição
+
+Responsável
+
+Código Fonte (programas codificados)  
+
+Código Fonte (programa codificado) desenvolvidos para implementar as funcionalidades (requisitos funcionais). O código ainda abrange bibliotecas, componentes, interfaces, scripts, serviços e builds.
+
+Desenvolvedores
+
+Script de Configuração  
+
+Script que demonstra como fazer a configuração para uso da API, incluído a definição de endpoints, chaves e tudo que é necessário para configurar clientes e servidor da API.
+
+Desenvolvedores
+
+Documentação   
+
+Descreve a API e de forma sucinta as classes, objetos, objetos, métodos, funções, bibliotecas, serviços componentes, APIs definidas e/ou utilizadas no código fonte.Exemplo de Documentação da API ISNB[https://brasilapi.com.br/docs#tag/IBGE/paths/~1ibge~1uf~1v1~1{code}/get](https://brasilapi.com.br/docs#tag/IBGE/paths/~1ibge~1uf~1v1~1%7Bcode%7D/get)
+
+Desenvolvedores
+
+Teste Unitário  
+
+Teste que evidencia e demonstra que as unidades de API funcionam isoladamente
+
+Desenvolvedores
+
+Teste de Integração  
+
+Teste que evidencia e demonstra que as unidades de software quando integradas funcionam.
+
+Desenvolvedores
