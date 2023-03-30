@@ -1,13 +1,12 @@
-Para design, desenvolvimento, Documentação e Distribuição (Deployment) de APIs são necessário definir os principais artefatos.<BR>
-<BR>
+Para design, desenvolvimento, Documentação e Distribuição (Deployment) de APIs são necessários definir os principais artefatos.<BR>
 Artetados são conjuntos de documentos, especificações, modelos e orientações uteis para o desenvolvimento de um produto.<BR>
 <BR>
-Abaixo apresentamos uma lista contendo os principais Artefatos de Entrada e Saída para Design, Desenvolvimento e Documento
+Abaixo apresentamos uma lista contendo os principais Artefatos de Entrada e Saída para Design, Desenvolvimento e Documentação
 de APIs.<BR>
-Atenção: Não temos a intenção de apresentar uma lista com todos artefatos, pois, a lista não exaustiva, isso significa que
-pode existir outros artefatos que não estão presentes na lista <BR>
+Atenção: Não temos a intenção de apresentar uma lista completa com todos artefatos, pois, a lista não é exaustiva, isso significa que
+pode existir outros artefatos que não estão presentes na lista.<BR>
 <BR>
-A lista de Artefatos para APIs é dividida em Entrada e Saída.<BR>
+A lista para APIs é dividida em Artefatos de Entrada e Artefatos de Saída.<BR>
 <BR>
 <B>Lista de Artefatos para APIs</B>
 
@@ -32,9 +31,8 @@ Modelo de Arquitetura da APIopcional | Modelo que especifica e detalha a arquite
 </html>
 <BR>
 <BR>
-<B>Artefatos de Saída</B><BR>
 <html><body>
-<!--StartFragment--><p data-pm-slice="1 4 []"><strong>Saída</strong></p>
+<!--StartFragment--><p data-pm-slice="1 4 []"><strong>Artefatos de Saída:</strong></p>
 
 Item | Descrição | Responsável
 -- | -- | --
