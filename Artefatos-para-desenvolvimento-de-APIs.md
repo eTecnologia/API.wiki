@@ -11,7 +11,7 @@ A lista de Artefatos para APIs é dividida em Entrada e Saída.<BR>
 <BR>
 <B>Lista de Artefatos para APIs</B>
 
-Entrada:
+<B>Artefatos de Entrada:</B>
 <html><body>
 <!--StartFragment-->
 
