@@ -42,7 +42,7 @@ Código Fonte (programas codificados)<BR>obrigatório | Código Fonte (programas
 Script de Configuração<BR>obrigatório | Script que mostra como fazer a configuração para uso da API, incluído a definição de endpoints, chaves e tudo que é necessário para configurar clientes e servidor da API. | Desenvolvedores
 Documentação <BR>obrigatório | Descreve a API e de forma sucinta as classes, objetos, objetos, métodos, funções, bibliotecas, serviços componentes, APIs definidas e/ou utilizadas no código fonte.Exemplo de Documentação da API ISNB https://brasilapi.com.br/docs#tag/IBGE/paths/~1ibge~1uf~1v1~1{code}/get | Desenvolvedores
 Teste Unitário<BR>obrigatório | Teste que evidencia e demonstra que as unidades de API funcionam isoladamente | Desenvolvedores
-Teste de Integração<BR>obrigatório | Teste que evidência e demonstra que as unidades de software quando integradas funcionam. | Desenvolvedores
+Teste de Integração<BR><font color="red">obrigatório</font> | Teste que evidência e demonstra que as unidades de software quando integradas funcionam. | Desenvolvedores
 
 <!--EndFragment-->
 </body>
