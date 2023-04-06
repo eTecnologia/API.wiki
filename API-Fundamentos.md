@@ -13,7 +13,7 @@ Essas APIs são chamadas de chamadas de procedimento remoto. O cliente conclui u
 A API Websocket é outro desenvolvimento moderno de API da Web que usa objetos JSON para passar dados. Uma API WebSocket oferece suporte à comunicação bidirecional entre aplicativos cliente e o servidor. O servidor pode enviar mensagens de retorno de chamada para clientes conectados, tornando-o mais eficiente que a API REST.<BR>
 <BR>
 <B>API REST</B><BR>
-Essas são as APIs mais populares e flexíveis encontradas na web atualmente. O cliente envia solicitações ao servidor como dados. O servidor usa essa entrada do cliente para iniciar as funções internas e retorna os dados de saída para o cliente. Vejamos as APIs REST com mais detalhes abaixo.
+Essas são as APIs mais populares e flexíveis encontradas na web atualmente. O cliente envia solicitações ao servidor como dados. O servidor usa essa entrada do cliente para iniciar as funções internas e retorna os dados de saída para o cliente. Vejamos as APIs REST com mais detalhes abaixo.<BR>
 O que são APIs REST?</B>
 REST significa Representational State Transfer. REST define um conjunto de funções como GET, PUT, DELETE, etc. que os clientes podem usar para acessar os dados do servidor. Clientes e servidores trocam dados usando HTTP.<BR>
 A principal característica da API REST  é a ausência de estado. A ausência de estado significa que os servidores não salvam os dados do cliente entre as solicitações. As solicitações do cliente para o servidor são semelhantes às URLs que você digita no navegador para visitar um site. As respostas do servidor são dados simples, sem a renderização gráfica típica de uma página da web.<BR>
@@ -22,7 +22,7 @@ A principal característica da API REST  é a ausência de estado. A ausência d
 Uma API da Web ou API de serviço da Web é uma interface de processamento de aplicativos entre um servidor da Web e um navegador da Web. Todos os serviços da web são APIs, mas nem todas as APIs são serviços da web. API REST é um tipo especial de API da Web que usa o estilo de arquitetura padrão explicado acima.<BR>
 Os diferentes termos em torno de APIs, como API Java ou APIs de serviço, existem porque, historicamente, as APIs foram criadas antes da rede mundial de computadores. As APIs da Web modernas são APIs REST e os termos podem ser usados de forma intercambiável.<BR>
 <BR>
-<B>O que são integrações de API?</B><B>
+<B>O que são integrações de API?</B><BR>
 As integrações de API são componentes de software que atualizam dados automaticamente entre clientes e servidores. Alguns exemplos de integrações de API são quando os dados são sincronizados automaticamente na nuvem a partir da galeria de imagens do telefone ou a hora e a data são sincronizadas automaticamente no laptop quando você viaja para outro fuso horário. As empresas também podem usá-los para automatizar com eficiência muitas funções do sistema.<BR>
 <BR>
 <B>Quais são os benefícios das APIs REST?</B><BR>
