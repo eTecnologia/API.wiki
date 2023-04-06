@@ -9,7 +9,7 @@ Essas APIs usam o Simple Object Access Protocol. Cliente e servidor trocam mensa
 <B>APIs de RPC</B><BR>
 Essas APIs são chamadas de chamadas de procedimento remoto. O cliente conclui uma função (ou procedimento) no servidor e o servidor envia a saída de volta ao cliente.<BR>
 <BR>
-<B>APIs de Websocket<B><BR>
+<B>APIs de Websocket</B><BR>
 A API Websocket é outro desenvolvimento moderno de API da Web que usa objetos JSON para passar dados. Uma API WebSocket oferece suporte à comunicação bidirecional entre aplicativos cliente e o servidor. O servidor pode enviar mensagens de retorno de chamada para clientes conectados, tornando-o mais eficiente que a API REST.<BR>
 <BR>
 <B>API REST</B><BR>
@@ -36,26 +36,27 @@ As APIs apresentam uma oportunidade única para as empresas atenderem às necess
 4. Facilidade de manutenção<BR>
 A API atua como um gateway entre dois sistemas. Cada sistema é obrigado a fazer alterações internas para que a API não seja impactada. Dessa forma, quaisquer alterações futuras de código por uma das partes não afetarão a outra parte.<BR>
 
-Quais são os diferentes tipos de API?<BR>
+<B>Quais são os diferentes tipos de API?</B><BR>
 As APIs são classificadas de acordo com sua arquitetura e escopo de uso. Já exploramos os principais tipos de arquiteturas de API, então vamos dar uma olhada no escopo de uso.<BR>
 <BR>
-APIs privadas<BR>
+<B>APIs privadas</B><BR>
 Eles são internos a uma empresa e usados apenas para conectar sistemas e dados dentro da empresa.<BR>
 <BR>
-APIs públicas <BR>
+<B>APIs públicas</B> <BR>
 Estes são abertos ao público e podem ser usados por qualquer pessoa. Pode ou não haver alguma autorização e custo associado a esses tipos de APIs.<BR>
 APIs de parceiros <BR>
 Eles são acessíveis apenas por desenvolvedores externos autorizados para ajudar nas parcerias entre empresas.<BR>
-APIs compostas 
+<B>APIs compostas</B><BR> 
 Eles combinam duas ou mais APIs diferentes para atender a requisitos ou comportamentos complexos do sistema. <BR>
 <BR>
-O que é um endpoint de API e por que ele é importante?<BR>
+<B>O que é um endpoint de API e por que ele é importante?</B><BR>
 Os endpoints da API são os pontos de contato finais no sistema de comunicação da API. Isso inclui URLs de servidor, serviços e outros locais digitais específicos de onde as informações são enviadas e recebidas entre os sistemas. Os endpoints da API são essenciais para as empresas por dois motivos principais: <BR>
-1. Segurança<BR>
+<B>1. Segurança</B><BR>
 Os endpoints da API tornam o sistema vulnerável a ataques. O monitoramento da API é crucial para evitar o uso indevido.<BR>
-2. Desempenho<BR>
+<B>2. Desempenho<BR></B>
 Os endpoints da API, especialmente os de alto tráfego, podem causar gargalos e afetar o desempenho do sistema.<BR>
-Como proteger uma API REST?<BR>
+<BR>
+<B>Como proteger uma API REST?</B><BR>
 Todas as APIs devem ser protegidas por meio de autenticação e monitoramento adequados. As duas principais formas de proteger as APIs REST incluem:<BR>
 1. Tokens de autenticação <BR>
 Eles são usados para autorizar os usuários a fazer a chamada de API. Os tokens de autenticação verificam se os usuários são quem afirmam ser e se têm direitos de acesso para essa chamada de API específica. Por exemplo, quando você faz login em seu servidor de e-mail, seu cliente de e-mail usa tokens de autenticação para acesso seguro.<BR>
